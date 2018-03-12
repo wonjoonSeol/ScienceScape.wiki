@@ -15,7 +15,7 @@ This folder contains everything you need for processing input from the Web of Sc
 
 ### Step 1: Download your data
 Log in to WOS with your institution's account, or your personal account.
-Look up whatever you need, and download the data files in the following format: **.txt, tab-delimited**.
+Look up whatever you need, and download the data files in the following format: **Tab-delimited and UTF-8**.
 
 ### Step 2: Input your data to our scripts
 Please place your .txt files (there can be many) in the **_data-wos_** folder of the previously indicated directory.
