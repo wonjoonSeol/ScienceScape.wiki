@@ -1,14 +1,14 @@
 # **Processing your data**
 
 As you know, Bibliotools is a tool developed by the Sciences Po Médialab.
-This repository contains a new application, **ScienceScapeS**, developed by the Codokans at King's College London, which partly uses some of the old bibliotools3.0 scripts you can find by clicking the following link:
+This repository contains a new application, **ScienceScapeS**, developed by the Codokans at King's College London, which partly uses some of the old Bibliotools3.0 scripts you can find by clicking the following link:
 
 https://github.com/medialab/bibliotools3.0
 
 _As an addendum to the previous set of instructions, here are some quick ways to process your input from the Web of Science._
 
 ## Using data processing scripts with the command line
-It is possible to use the refactored version of bibliotools3.0 without the ScienceScapeS website.
+It is possible to use the refactored version of Bibliotools3.0 without the ScienceScapeS website.
 To do so, please locate the back-end folder in our repository: https://github.com/wonjoonSeol/ScienceScape/tree/master/mysite/bibliotools3.0
 
 This folder contains everything you need for processing input from the Web of Science.
@@ -26,7 +26,7 @@ In the _**scripts**_ folder of the directory, you will find a script named _**ru
 
 A critical step before running this script file is to make sure you've downloaded and correctly installed all dependencies. A guide to doing this is included to the side.
 
-In order to make a coherent use of the bibliotools scripts, you need to define time spans.
+In order to make a coherent use of the Bibliotools scripts, you need to define time spans.
 Time spans will help our application separate your references, articles and data be separated according to their date of publication. The time spans may be interleaved and you may enter whatever year you please (that is, a time span could be **_2010-2033_** or **_1700-1800_**).
 
 Provided your time spans are in the correct format, that is __**StartYear-EndYear**__, you may now run the following command to ignite the process:
@@ -37,10 +37,10 @@ Example: this is a valid running_scripts command:
 
 `python running_scripts.py -bound 2000-2005 2007-2019 2002-2018`
 
-### Final step: observe the output
+### Final step: Viewing output
 
 During the execution of the command, you will see many printed notices on the command line.
-There are five steps to our process (originally inspired by and partly defined upon the bibliotools3.0 scripts):
+There are five steps to our process (originally inspired by and partly defined by the Bibliotools3.0 scripts):
 
 _**1. Merging your corpus files**_ (functionality completed by the refactored script `merging_corpus.py`): during this step, your files are being merged into one big file (we know how frustrating it is to have a limit on the number of files you download, but sadly this is out of our hands).
 
@@ -51,7 +51,7 @@ Just for information, _corpus_ means _group of texts_, which is a word heavily u
 
 ***
 
-_**2. Parsing your files**_ (`parsers.py`, `utility.py` and `parse_and_group.py`): during this step, each element in your data will be separated according to your time span definitions. As for the bibliotools3.0 scripts previously developed, references, subjects, authors, institutions, keywords and countries will be parsed.
+_**2. Parsing your files**_ (`parsers.py`, `utility.py` and `parse_and_group.py`): during this step, each element in your data will be separated according to your time span definitions. As for the Bibliotools3.0 scripts previously developed, references, subjects, authors, institutions, keywords and countries will be parsed.
 
 At the end of the process, you will observe many .dat files in the span folders. Feel free to explore the folders and files, to learn more about the directory structure.
 
