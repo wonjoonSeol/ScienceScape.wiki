@@ -24,6 +24,8 @@ You may now proceed to the next step.
 ### Step 3: Let's go
 In the _**scripts**_ folder of the directory, you will find a script named _**running_scripts.py**_. This is a Python script that can be run directly from your terminal, by using the keyword **_python_**. Please make sure that you are in the correct directory before attempting to run the script (that is, you have changed the current directory to _scripts_ beforehand).
 
+A critical step before running this script file is to make sure you've downloaded and correctly installed all dependencies. A guide to doing this is included to the side.
+
 In order to make a coherent use of the bibliotools scripts, you need to define time spans.
 Time spans will help our application separate your references, articles and data be separated according to their date of publication. The time spans may be interleaved and you may enter whatever year you please (that is, a time span could be **_2010-2033_** or **_1700-1800_**).
 
