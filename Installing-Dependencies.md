@@ -41,6 +41,7 @@ It is recommended to set up a python virtual environment with the `virtualenv` t
 
 ### Installing NumPy
 You can easily install numpy with the following command:
+
     $ pip install numpy
 
 ### Installing MatPlotLib / Networkx
