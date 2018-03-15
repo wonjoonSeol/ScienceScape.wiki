@@ -1,21 +1,30 @@
 Before running any of the Bibliotools Python scripts, it is essential to ensure that you've locally installed all of the required dependencies the tool uses for data visualisation and argument processing.
 
 # Using Pipenv
-Managing dependencies are easy using pipenv.
+Managing dependencies are easy using pipenv. The concrete requirements for a Python Application is set up as Pipfile, including where the packages should be fetched from and their loose version constraints.
+
+The details of the environment (all installed packages with pinned versions and other details) is stored in Pipfile.lock, for reproducibility. This file will be automatically generated and should not be modified by the user.
 
 If you're on MacOS, use can install Pipenv easily with Homebrew:
 
-$ brew install pipenv
+`$ brew install pipenv`
+
 Or, if you're using Ubuntu 17.10:
 
-$ sudo apt install software-properties-common python-software-properties
-$ sudo add-apt-repository ppa:pypa/ppa
-$ sudo apt update
-$ sudo apt install pipenv
+`$ sudo apt install software-properties-common python-software-properties`
+`$ sudo add-apt-repository ppa:pypa/ppa`
+`$ sudo apt update`
+`$ sudo apt install pipenv`
+
 Otherwise, just use pip:
+`$ pip install pipenv`
 
-$ pip install pipenv
+Install dependencies
 
+`$ pipenv install`
+
+and invoke shell 
+`$ pipenv shell`
 
 
 # Using Pip
