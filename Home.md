@@ -5,7 +5,10 @@
 **The following pages will help you use and reuse our application.**
 
 ***
-
+### Our Standalone Scripts
 * [How to use the Data Processing Scripts](https://github.com/wonjoonSeol/ScienceScape/wiki/Our-Data-Processing-Scripts)
 * [How to modify headers](https://github.com/wonjoonSeol/ScienceScape/wiki/Modify-headers-extracted-from-WOS)
 * [How to install Bibliotools Dependencies](https://github.com/wonjoonSeol/ScienceScape/wiki/Installing-Dependencies)
+
+### The Website
+Add instructions for the website here.
