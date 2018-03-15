@@ -25,6 +25,7 @@ Install dependencies
     $ pipenv install
 
 and invoke shell 
+
     $ pipenv shell
 
 Now you have all the dependencies ready to run on your local machine!
