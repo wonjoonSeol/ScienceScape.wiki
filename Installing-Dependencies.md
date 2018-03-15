@@ -1,5 +1,25 @@
 Before running any of the Bibliotools Python scripts, it is essential to ensure that you've locally installed all of the required dependencies the tool uses for data visualisation and argument processing.
 
+# Using Pipenv
+Managing dependencies are easy using pipenv.
+
+If you're on MacOS, use can install Pipenv easily with Homebrew:
+
+$ brew install pipenv
+Or, if you're using Ubuntu 17.10:
+
+$ sudo apt install software-properties-common python-software-properties
+$ sudo add-apt-repository ppa:pypa/ppa
+$ sudo apt update
+$ sudo apt install pipenv
+Otherwise, just use pip:
+
+$ pip install pipenv
+
+
+
+# Using Pip
+
 ### Installing ArgParse
 You can easily install argparse with the following command:
 `pip install argparse`
