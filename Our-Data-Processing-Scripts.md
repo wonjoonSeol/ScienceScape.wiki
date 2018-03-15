@@ -22,7 +22,7 @@ Please place your .txt files (there can be many) in the **_data-wos_** folder of
 You may now proceed to the next step.
 
 ### Step 3: Let's go
-In the _**scripts**_ folder of the directory, you will find a script named _**running_scripts.py**_. This is a Python script that can be run directly from your terminal, by using the keyword **_python_**. Please make sure that you are in the correct directory before attempting to run the script (that is, you have changed the current directory to _scripts_ beforehand).
+In the _**scripts**_ folder of the directory, you will find a script named _**graph_gen.py**_. This is a Python script that can be run directly from your terminal, by using the keyword **_python_**. Please make sure that you are in the correct directory before attempting to run the script (that is, you have changed the current directory to _scripts_ beforehand).
 
 A critical step before running this script file is to make sure you've downloaded and correctly installed all dependencies. A guide to doing this can be found [here](https://github.com/wonjoonSeol/ScienceScape/wiki/Installing-Dependencies).
 
@@ -31,11 +31,11 @@ Time spans will help our application separate your references, articles and data
 
 Provided your time spans are in the correct format, that is __**StartYear-EndYear**__, you may now run the following command to ignite the process:
 
-`python running_scripts.py -bound Span1 Span2 ........ SpanN`
+`python graph_gen.py -bound Span1 Span2 ........ SpanN`
 
 Example: this is a valid running_scripts command:
 
-`python running_scripts.py -bound 2000-2005 2007-2019 2002-2018`
+`python graph_gen.py -bound 2000-2005 2007-2019 2002-2018`
 
 ### Final step: Viewing output
 
