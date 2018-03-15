@@ -53,3 +53,11 @@ You may install the remaining dependencies with the following:
 These tools are both used for generating graphs that will then be visualised using Gephi, or within our online visualisation environment.
 
 Congratulations! You are now ready to start scientometric analysis with Bibliotools.
+[Go Back](https://github.com/wonjoonSeol/ScienceScape/wiki/Our-Data-Processing-Scripts)
+
+
+***
+
+
+> _Something wrong with this set of instructions?_
+> Log an issue to help us fix it.
