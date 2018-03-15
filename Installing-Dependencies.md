@@ -17,6 +17,7 @@ Or, if you're using Ubuntu 17.10:
     $ sudo apt install pipenv
 
 Otherwise, just use pip:
+
     $ pip install pipenv
 
 Install dependencies
