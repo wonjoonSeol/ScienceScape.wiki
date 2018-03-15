@@ -12,19 +12,21 @@ If you're on MacOS, use can install Pipenv easily with Homebrew:
 Or, if you're using Ubuntu 17.10:
 
     $ sudo apt install software-properties-common python-software-properties
-    $ sudo add-apt-repository ppa:pypa/ppa` $ sudo apt update`
-    $ sudo apt install pipenv`
+    $ sudo add-apt-repository ppa:pypa/ppa` 
+    $ sudo apt update
+    $ sudo apt install pipenv
 
 Otherwise, just use pip:
-    $ pip install pipenv`
+    $ pip install pipenv
 
 Install dependencies
 
     $ pipenv install
 
 and invoke shell 
-    $ pipenv shell`
+    $ pipenv shell
 
+Now you have all the dependencies ready to run on your local machine!
 
 # Using Pip
 
