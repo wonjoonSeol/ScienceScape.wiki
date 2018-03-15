@@ -24,7 +24,7 @@ Install dependencies
 
     $ pipenv install
 
-and invoke shell 
+And invoke shell 
 
     $ pipenv shell
 
