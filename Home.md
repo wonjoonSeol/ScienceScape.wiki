@@ -14,4 +14,4 @@
 * [How to install Bibliotools Dependencies](https://github.com/wonjoonSeol/ScienceScape/wiki/Installing-Dependencies)
 * [About](https://github.com/wonjoonSeol/ScienceScape/wiki/About)
 ### The Website
-Add instructions for the website here.
+Stuck on how to use the website? Consult our **video tutorial**, at the following link: ADD LINK HERE
