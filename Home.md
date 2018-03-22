@@ -7,11 +7,16 @@
 ***
 ### Our Standalone Scripts
 * [How to use the Data Processing Scripts](https://github.com/wonjoonSeol/ScienceScape/wiki/Our-Data-Processing-Scripts)
+* [How to modify data headers](https://github.com/wonjoonSeol/ScienceScape/wiki/Modify-headers-extracted-from-WOS)
+* [How to install Bibliotools Dependencies](https://github.com/wonjoonSeol/ScienceScape/wiki/Installing-Dependencies)
 
 ***
 ### Additional Information
-* [How to modify headers](https://github.com/wonjoonSeol/ScienceScape/wiki/Modify-headers-extracted-from-WOS)
-* [How to install Bibliotools Dependencies](https://github.com/wonjoonSeol/ScienceScape/wiki/Installing-Dependencies)
-* [About](https://github.com/wonjoonSeol/ScienceScape/wiki/About)
+
+
+* [ScienceScapeS, the story](https://github.com/wonjoonSeol/ScienceScape/wiki/About)
+
+***
+
 ### The Website
 Stuck on how to use the website? Consult our **video tutorial**, at the following link: ADD LINK HERE
