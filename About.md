@@ -5,5 +5,5 @@ The original version was developed by a small group of engineers affiliated with
 ## A collaboration
 **Feel free to open an issue on our repo if there is any improvement you feel that can be made, or any bug that should be brought to our attention.**
 
-Thank you for using Bibliotools!
+Thank you for using ScienceScapeS and Bibliotools!
 
