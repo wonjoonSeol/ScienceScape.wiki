@@ -6,9 +6,15 @@
 
 ***
 ### Our Standalone Scripts
+
+Yes, the data processing scripts can be run on their own, without the user interface.
+Here are some tips to help you get started.
+
 * [How to use the Data Processing Scripts](https://github.com/wonjoonSeol/ScienceScape/wiki/Our-Data-Processing-Scripts)
 * [How to modify data headers](https://github.com/wonjoonSeol/ScienceScape/wiki/Modify-headers-extracted-from-WOS)
 * [How to install Bibliotools Dependencies](https://github.com/wonjoonSeol/ScienceScape/wiki/Installing-Dependencies-for-Bibliotools-scripts)
+
+Please note that some dependencies may need to be installed, depending on your current computing environment. If installing dependencies (see article above) does not solve the problem, please install any missing dependency or log an issue.
 
 ***
 ### Additional Information
