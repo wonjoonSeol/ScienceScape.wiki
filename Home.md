@@ -16,6 +16,10 @@ Here are some tips to help you get started.
 
 Please note that some dependencies may need to be installed, depending on your current computing environment. If installing dependencies (see article above) does not solve the problem, please install any missing dependency or log an issue.
 
+Our Standalone scripts are a redesigned, refactored and tested version of Sebastian Grauwin's Bibliotools.
+Please refer to this paper for more information:
+_S Grauwin, P Jensen, Mapping Scientific Institutions. Scientometrics 89(3), 943-954 (2011)_
+
 ***
 ### Additional Information
 
