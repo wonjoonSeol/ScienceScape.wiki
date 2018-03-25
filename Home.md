@@ -21,7 +21,7 @@ Please note that some dependencies may need to be installed, depending on your c
 
 
 * [ScienceScapeS, the story](https://github.com/wonjoonSeol/ScienceScape/wiki/About)
-
+* [Downloading WOS files, how to](https://github.com/wonjoonSeol/ScienceScape/wiki/Downloading-your-data)
 ***
 
 ### The Website
