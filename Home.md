@@ -32,3 +32,11 @@ _S Grauwin, P Jensen, Mapping Scientific Institutions. Scientometrics 89(3), 943
 Stuck on how to use the website? Consult our **video tutorial**, at the following link: ADD LINK HERE
 
 * Need to run the website locally? Please consult [this page.](https://github.com/wonjoonSeol/ScienceScape/wiki/Running-the-application-locally)
+
+***
+
+### A collaboration
+
+ScienceScapeS started off as a group project, but it is open source and your contribution is valuable.
+
+**_Shayne, Nathan, Britton, Jack, Alexander, Paul, Saadman, Wonjoon and Nicolas would like to thank you for reading this Wiki page._**
