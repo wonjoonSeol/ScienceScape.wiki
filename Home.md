@@ -31,7 +31,9 @@ _S Grauwin, P Jensen, Mapping Scientific Institutions. Scientometrics 89(3), 943
 ### The Website
 Stuck on how to use the website? Consult our [video tutorial!](https://drive.google.com/file/d/1LSxAtubzecWtizBA8p9THWFJRDdJxCE1/view?usp=sharing)
 
-* Need to run the website locally? Please consult [this page.](https://github.com/wonjoonSeol/ScienceScape/wiki/Running-the-application-locally)
+* Need to **run the website**? Please consult [this page.](https://github.com/wonjoonSeol/ScienceScape/wiki/Running-the-application-locally)
+
+* Need to **test the website**? Please consult [this page.](https://github.com/wonjoonSeol/ScienceScape/wiki/Testing-the-application)
 
 ***
 
