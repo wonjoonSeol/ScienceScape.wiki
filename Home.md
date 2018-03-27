@@ -39,4 +39,6 @@ Stuck on how to use the website? Consult our **video tutorial**, at the followin
 
 ScienceScapeS started off as a group project, but it is open source and your contribution is valuable.
 
+* [ScienceScapeS, the ad](https://drive.google.com/file/d/1k3elDI0bKDmALkzMAH7X9hj7iSOsH3db/view?usp=sharing)
+
 **_Shayne, Nathan, Britton, Jack, Alexander, Paul, Saadman, Wonjoon and Nicolas would like to thank you for reading this Wiki page._**
