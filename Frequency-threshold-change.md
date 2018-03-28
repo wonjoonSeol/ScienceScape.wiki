@@ -1,5 +1,3 @@
-# Frequency threshold change 
-
 The design of our application accommodates for further changes. We made sure our scripts were entirely extensible, by applying the following practice:
 
 If a situation arises **where scripts should be able to perform a task, while the user interface should not necessarily accommodate it**, prepare the scripts for extensibility and make sure the user interface can be updated easily, without having to face a cascade of code.
