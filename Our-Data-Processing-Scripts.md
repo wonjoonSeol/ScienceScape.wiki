@@ -9,7 +9,7 @@ _As an addendum to the previous set of instructions, here are some quick ways to
 
 ## Using data processing scripts with the command line
 It is possible to use the refactored version of Bibliotools3.0 without the ScienceScapeS website.
-To do so, please locate the back-end folder in our repository: https://github.com/wonjoonSeol/ScienceScape/tree/master/mysite/bibliotools3.0
+To do so, please locate the back-end folder in our repository: https://github.com/wonjoonSeol/ScienceScape/tree/master/bibliotools3
 
 This folder contains everything you need for processing input from the Web of Science.
 
