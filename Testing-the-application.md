@@ -21,6 +21,7 @@ The reason for this is that **the back-end is used by the application, but is no
 Our test files are located in the `tests/` directory of our application, and are separated in two subfolders: `tests_bibliotools` (back-end) and `tests_front_end` (front-end).
 
 In case the given shell scripts do not work on your machine, please run the following:
+
 `python3 manage.py test tests/ --with-coverage --settings=mysite.settings.local`
 
 Again, this shows coverage for **the front-end only**, since **the back-end is used by the application, but is not part of the application since it has to be reusable as a standalone set of scripts.**
